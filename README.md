@@ -1,3 +1,4 @@
+Contributed with my team to develop
 # 🎓 Exam Management System
 
 An end-to-end **exam management web application** built using **Angular** for the frontend and **ASP.NET Core Web API** for the backend. It supports authentication, role-based access control, and full exam creation, viewing, editing, and deletion features.
